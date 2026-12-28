@@ -1,3 +1,4 @@
+- [Pin](https://github.com/Sonnik73/Pin) - Open-source (GPL-3.0) offline planner for Android and Windows with local storage, a restorable planner archive, Markdown export, and optional Google Drive sync. GitHub builds check releases for updates.
 # awesome-local-first
 
 A curated list of awesome [Local-First Software](https://www.inkandswitch.com/local-first/)
